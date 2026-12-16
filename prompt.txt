@@ -1,0 +1,28 @@
+Build/update the UI following these strict design, animation, and UX rules:
+1. Visual Design & Anti-"Vibecoded" Rules (Avoid Clichés)
+Bullet Do NOT use a purple-to-blue gradient or gradient hero text.
+Bullet Do NOT put emojis in headings.
+Bullet Do NOT use Inter font everywhere or rely on untouched default shadcn UI.
+Bullet Do NOT use colored left-border cards, glassmorphism cards, or low-contrast dark mode.
+Bullet Do NOT lay out three icon boxes in a row or put a badge above the headline.
+Bullet Do NOT use Lucide icons everywhere, fade-in-on-scroll sections, a cursor-following beam, or buttons that fade on hover.
+Bullet Maintain consistent spacing throughout; do NOT use inconsistent spacing or em dashes everywhere, and avoid generic buzzword copy.
+Bullet Avoid overused serif italic accent words and cliched Space Grotesk + Instrument Serif pairings.
+Bullet Do NOT add artificial grain textures.
+1. Apple-Style Motion & Interaction Hacks
+Bullet Scale elements from 0.97 rather than scaling from 0.
+Bullet Scale buttons down to 0.97 on press for tactile responsiveness.
+Bullet On an invalid/wrong password, shake the input in addition to turning it red so the error is unmistakable.
+Bullet When moving between steps in a stepper, slide in the direction of navigation instead of fading.
+Bullet For accordions, enable smooth height animation (e.g., via interpolate-size / smooth size transition) rather than snapping.
+Bullet Animate transform instead of top or left to avoid layout repaints and keep motion smooth.
+Bullet Temporarily disable transitions during theme switching so all transitions do not fire at once and look glitchy.
+Bullet For tooltips, only delay the first tooltip and make subsequent tooltips appear snappily.
+Bullet Use spring physics rather than fixed-duration transitions so flicks/gestures preserve momentum.
+Bullet Add rubber-band resistance when dragging past the bounds of a carousel.
+1. OTP Screen Polish & UX
+Bullet Clean up purple gradients and support auto-submit when the code is complete.
+Bullet Remove unnecessary extra words and strip unrequested borders for a cleaner layout.
+Bullet Apply a subtle iridescent background and improve OTP tile contrast so it feels refined and readable.
+Bullet Animate digit entry and provide clear visual feedback for each state (idle/focused/filled/error/success).
+Bullet Support SMS/text one-time-code autofill so users don't have to type it manually.
